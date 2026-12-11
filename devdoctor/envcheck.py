@@ -63,10 +63,9 @@ def _scan_files(
 
         rel_parts = p.relative_to(root).parts
 
-        if git_files is None:
-            if any(should_skip_dir(part, root / Path(*rel_parts[:i + 1]))
-                   for i, part in enumerate(rel_parts[:-1])):
-                continue
+        if any(should_skip_dir(part, root / Path(*rel_parts[:i + 1]))
+               for i, part in enumerate(rel_parts[:-1])):
+            continue
 
         if not include_tests:
             if any(part in SKIP_TEST_DIRS for part in rel_parts):

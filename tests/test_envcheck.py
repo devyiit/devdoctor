@@ -1,5 +1,6 @@
 """Tests for envcheck."""
 
+import subprocess
 from pathlib import Path
 
 from devdoctor.envcheck import run
@@ -144,3 +145,28 @@ def test_venv_name_pattern_skipped(tmp_path: Path):
     result = run(tmp_path)
     msgs = " ".join(f.message for f in result.findings)
     assert "INNER_VAR" not in msgs
+
+
+def test_git_tracked_node_modules_skipped(tmp_path: Path):
+    """node_modules tracked in git should still be excluded from env scan."""
+    subprocess.run(["git", "init", "-b", "main"], cwd=tmp_path, capture_output=True)
+    subprocess.run(
+        ["git", "-c", "user.name=Dev", "-c", "user.email=d@test.com",
+         "commit", "--allow-empty", "-m", "init"],
+        cwd=tmp_path, capture_output=True,
+    )
+    nm = tmp_path / "node_modules" / "pkg"
+    nm.mkdir(parents=True)
+    (nm / "index.js").write_text("process.env.NM_SECRET\n", encoding="utf-8")
+    (tmp_path / "app.js").write_text("process.env.APP_VAR\n", encoding="utf-8")
+    (tmp_path / ".env.example").write_text("", encoding="utf-8")
+    subprocess.run(["git", "add", "."], cwd=tmp_path, capture_output=True)
+    subprocess.run(
+        ["git", "-c", "user.name=Dev", "-c", "user.email=d@test.com",
+         "commit", "-m", "add files"],
+        cwd=tmp_path, capture_output=True,
+    )
+    result = run(tmp_path)
+    msgs = " ".join(f.message for f in result.findings)
+    assert "NM_SECRET" not in msgs
+    assert "APP_VAR" in msgs

@@ -14,3 +14,4 @@ venv/
 .nox/
 sandbox/work/
 .pytest_cache/
+.claude/ 

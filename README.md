@@ -1,4 +1,4 @@
-**English** | [Turkce](README.tr.md)
+**English** | [Türkçe](README.tr.md)
 
 # devdoctor
 
@@ -125,6 +125,8 @@ devdoctor logs sandbox/work/app.log --top 5
 10000 lines, 5 unique patterns
 ```
 
+![devdoctor logs output](docs/logs.png)
+
 ### `devdoctor hotspots [path] [--html report.html] [--max-todos N] [--include-tests] [--include-docs]`
 
 **Problem:** You can't see the risky spots in a project (frequently changed files, files touched by many people, stale TODOs).
@@ -155,6 +157,8 @@ devdoctor hotspots sandbox/work --html report.html
 
 4 hotspots, 2 multi-author files, 2 TODOs
 ```
+
+![devdoctor hotspots output](docs/hotspots.png)
 
 ## Limitations
 

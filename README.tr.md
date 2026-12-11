@@ -1,4 +1,4 @@
-[English](README.md) | **Turkce**
+[English](README.md) | **Türkçe**
 
 # devdoctor
 
@@ -115,6 +115,8 @@ devdoctor logs sandbox/work/app.log --top 5
 10000 lines, 5 unique patterns
 ```
 
+![devdoctor logs çıktısı](docs/logs.png)
+
 ### `devdoctor hotspots [yol] [--html rapor.html] [--max-todos N] [--include-tests] [--include-docs]`
 
 **Sorun:** Projedeki riskli noktalari (cok degisen, cok kisinin dokundugu, eski TODO'lar) goremiyorsun.
@@ -145,6 +147,8 @@ devdoctor hotspots sandbox/work --html report.html
 
 4 hotspots, 2 multi-author files, 2 TODOs
 ```
+
+![devdoctor hotspots çıktısı](docs/hotspots.png)
 
 ## Gelistirme
 

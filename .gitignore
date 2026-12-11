@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+.testvenv/
+venv/
+.env
+*.egg
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+sandbox/work/
+.pytest_cache/

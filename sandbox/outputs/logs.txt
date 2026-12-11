@@ -1,0 +1,17 @@
+                                     logs                                      
+┌──────────┬──────────────────────────────────┬──────────────────────┬────────┐
+│ Level    │ Message                          │ File                 │   Line │
+├──────────┼──────────────────────────────────┼──────────────────────┼────────┤
+│ error    │ [2021x] <TS> ERROR  Connection   │ sandbox\work\app.log │      2 │
+│          │ to <IP> timed out after <NUM>ms  │                      │        │
+│ info     │ [2016x] <TS> DEBUG  Cache hit    │ sandbox\work\app.log │      6 │
+│          │ ratio: <NUM>%                    │                      │        │
+│ info     │ [2012x] <TS> INFO   Request from │ sandbox\work\app.log │      1 │
+│          │ <IP> processed in <NUM>ms        │                      │        │
+│ info     │ [1987x] <TS> INFO   Cron job     │ sandbox\work\app.log │      8 │
+│          │ <NUM> completed in <NUM>ms       │                      │        │
+│ warning  │ [1964x] <TS> WARN   Slow query   │ sandbox\work\app.log │      4 │
+│          │ took <NUM>ms for user <UUID>     │                      │        │
+└──────────┴──────────────────────────────────┴──────────────────────┴────────┘
+
+10000 lines, 5 unique patterns

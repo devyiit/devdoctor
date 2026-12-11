@@ -1,0 +1,20 @@
+                                   hotspots                                    
+┌──────────┬────────────────────────────┬────────────────────────────┬────────┐
+│ Level    │ Message                    │ File                       │   Line │
+├──────────┼────────────────────────────┼────────────────────────────┼────────┤
+│ info     │ -- Most Changed Files --   │                            │        │
+│ info     │ 7 changes                  │ devdoctor/hotspots.py      │        │
+│ info     │ 6 changes                  │ README.md                  │        │
+│ info     │ 6 changes                  │ devdoctor/cli.py           │        │
+│ info     │ 5 changes                  │ PROGRESS.md                │        │
+│ info     │ 5 changes                  │ sandbox/outputs/hotspots_… │        │
+│ info     │ 5 changes                  │ tests/test_hotspots.py     │        │
+│ info     │ 4 changes                  │ pyproject.toml             │        │
+│ info     │ 4 changes                  │ tests/test_readmecheck.py  │        │
+│ info     │ 4 changes                  │ tests/test_flaky.py        │        │
+│ info     │ 3 changes                  │ sandbox/outputs/flaky.txt  │        │
+│ info     │ Single-author repo: no     │                            │        │
+│          │ multi-author files         │                            │        │
+└──────────┴────────────────────────────┴────────────────────────────┴────────┘
+
+10 hotspots, 0 multi-author files, 0 TODOs
